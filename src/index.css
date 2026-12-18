@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #f2f3f5;
+  --bg-panel: #ffffff;
+  --bg-subtle: #f7f8fa;
+  --bg-hover: #eef0f4;
+  --border: #e2e5ec;
+  --border-strong: #cdd2dd;
+  --text-primary: #14171f;
+  --text-secondary: #565e70;
+  --text-muted: #848d9f;
+  --accent: #1f5eff;
+  --accent-hover: #174ce0;
+  --accent-soft: #ecf2ff;
+  --danger: #d92d20;
+  --danger-soft: #fef3f2;
+  --success: #067647;
+  --success-soft: #ecfdf3;
+}
+
+[data-theme="dark"] {
+  --bg-canvas: #0e1117;
+  --bg-panel: #161a24;
+  --bg-subtle: #1c212e;
+  --bg-hover: #232939;
+  --border: #282f40;
+  --border-strong: #374057;
+  --text-primary: #f1f4f9;
+  --text-secondary: #9da7bc;
+  --text-muted: #6e788f;
+  --accent: #4c82ff;
+  --accent-hover: #3b71f0;
+  --accent-soft: #182747;
+  --danger: #f97066;
+  --danger-soft: #3a1919;
+  --success: #47cd89;
+  --success-soft: #112e21;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: "Inter", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui,
+    -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 999px;
+}

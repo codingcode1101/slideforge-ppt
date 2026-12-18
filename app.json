@@ -1,0 +1,8 @@
+{
+  "slug": "slideforge-ppt",
+  "version": "1.0.0",
+  "name": "SlideForge",
+  "tagline": "AI-powered presentation studio with outline planning, live editing, native PPTX export, and one-click public sharing.",
+  "description": "SlideForge helps you turn a topic, brief, or notes into a polished, presentation-ready slide deck inside Anna.\n\nKey capabilities:\n- Cost-aware AI workflow: auto-selects high-value models from Anna's model catalog, generates a lightweight editable outline first, and supports single-slide AI refinement to save Compute Units.\n- 8 structured slide layouts: Cover, Agenda, Bullet Points, Two-Column Comparison, Key Metrics, Timeline, Image + Text (with optional on-demand AI image generation), and Closing.\n- 5 curated visual themes synchronized across canvas editing, full-screen present mode, public HTML sharing, and native PowerPoint export.\n- True editable .pptx export (generated directly in-browser via PptxGenJS with native text boxes, charts/cards, theme styling, and speaker notes).\n- Cloud persistence via Anna Storage and one-click public deck links via Anna Share.",
+  "category": "productivity"
+}

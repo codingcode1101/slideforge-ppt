@@ -1,0 +1,36 @@
+{
+  "schema": 4,
+  "required_executas": [],
+  "optional_executas": [],
+  "tags": ["ppt", "slides", "presentation", "ai", "productivity"],
+  "ui": {
+    "form_factors": ["desktop"],
+    "bundle": {
+      "format": "static-spa",
+      "entry": "index.html",
+      "external_origins": []
+    },
+    "views": [
+      {
+        "name": "main",
+        "title": "SlideForge AI PPT",
+        "default": true,
+        "default_size": { "w": 1240, "h": 780 },
+        "min_size": { "w": 760, "h": 540 },
+        "resizable": true,
+        "movable": true,
+        "single_instance": true
+      }
+    ],
+    "host_api": {
+      "share": true
+    },
+    "csp_overrides": {},
+    "state_merge": "last_writer_wins"
+  },
+  "dev": {
+    "fixtures": ["fixtures/*.jsonl"],
+    "seed_storage": {},
+    "user_id": 1
+  }
+}
